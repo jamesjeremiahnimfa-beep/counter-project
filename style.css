@@ -1,0 +1,33 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f1e8e3;
+  color: #3d2520;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#counter {
+  display: block;
+  margin-bottom: 24px;
+  font-size: 96px;
+  font-weight: 700;
+}
+
+.mybuttons {
+  padding: 12px 20px;
+  margin: 0 6px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgb(148, 88, 35);
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.mybuttons:hover {
+  background-color: rgb(122, 70, 26);
+}
